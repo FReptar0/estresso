@@ -80,7 +80,7 @@ export function PhilosophySection() {
               es opcional&rdquo;
             </p>
             {/* Attribution */}
-            <footer className="mt-4 text-sm tracking-wide uppercase text-muted-foreground md:mt-5">
+            <footer className="mt-4 text-center text-sm tracking-wide uppercase text-muted-foreground md:mt-5">
               &mdash; Buda
             </footer>
           </blockquote>
