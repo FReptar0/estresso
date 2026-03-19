@@ -15,7 +15,7 @@ export const CONTACT = {
   phone: "+52 33 3954 3828",
   email: "estressocafe@gmail.com",
   mapsUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3732.7!2d-103.385!3d20.68!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjDCsDQwJzQ4LjAiTiAxMDPCsDIzJzA2LjAiVw!5e0!3m2!1ses!2smx!4v1",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3732.356326998033!2d-103.38633343452173!3d20.695750232974916!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428af004e1900fb%3A0x2f12a8463bfc0c13!2sEstresso%20caf%C3%A9!5e0!3m2!1ses-419!2smx!4v1773896898976!5m2!1ses-419!2smx",
 } as const;
 
 export const SOCIAL = {

@@ -7,43 +7,48 @@
 /* === DESIGN SYSTEM: Warm Ritual === */
 
 :root {
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --border: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
+  /* Warm Ritual Palette */
+  --background: #fffaf5;
+  --foreground: #1c1917;
+  --primary: #6f4e37;
+  --primary-foreground: #fffaf5;
+  --secondary: #92400e;
+  --secondary-foreground: #fffaf5;
+  --accent: #c53030;
+  --accent-foreground: #ffffff;
+  --muted: #f5f0eb;
+  --muted-foreground: #57534e;
+  --card: #ffffff;
+  --card-foreground: #1c1917;
+  --popover: #ffffff;
+  --popover-foreground: #1c1917;
+  --border: #e7e0d8;
+  --ring: #6f4e37;
+  --input: #e7e0d8;
+  --destructive: #dc2626;
   --destructive-foreground: #ffffff;
-  --input: oklch(0.922 0 0);
-  --radius: 0.625rem;
+  --radius: 0.75rem;
 
-  /* Footer / dark surfaces */
+  /* Surfaces */
   --surface-dark: #1c1917;
   --surface-dark-foreground: #e7e0d8;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --chart-1: oklch(0.809 0.105 251.813);
-  --chart-2: oklch(0.623 0.214 259.815);
-  --chart-3: oklch(0.546 0.245 262.881);
-  --chart-4: oklch(0.488 0.243 264.376);
-  --chart-5: oklch(0.424 0.199 265.638);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+
+  /* Charts (warm tones) */
+  --chart-1: #6f4e37;
+  --chart-2: #92400e;
+  --chart-3: #c53030;
+  --chart-4: #b45309;
+  --chart-5: #78350f;
+
+  /* Sidebar (not used but required by shadcn) */
+  --sidebar: #f5f0eb;
+  --sidebar-foreground: #1c1917;
+  --sidebar-primary: #6f4e37;
+  --sidebar-primary-foreground: #fffaf5;
+  --sidebar-accent: #f5f0eb;
+  --sidebar-accent-foreground: #1c1917;
+  --sidebar-border: #e7e0d8;
+  --sidebar-ring: #6f4e37;
 }
 
 @theme inline {
@@ -69,6 +74,8 @@
 
   --font-heading: var(--font-lora);
   --font-body: var(--font-raleway);
+  --font-handwritten: var(--font-caveat);
+  --font-stamp: var(--font-cinzel-decorative);
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: var(--radius);
